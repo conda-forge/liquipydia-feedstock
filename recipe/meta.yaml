@@ -1,5 +1,5 @@
 {% set name = "liquipydia" %}
-{% set version = "0.2.0" %}
+{% set version = "0.2.1" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 7677d8e6ba936a32336f634bc140baac0989e1f5bb447f902b9f340b71d28ca1
+  sha256: adf11ec0aac8a45ec9505d51768e99654a419fa6bb9577cae2613b347267e7e1
 
 build:
   number: 0
