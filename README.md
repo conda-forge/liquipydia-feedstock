@@ -16,7 +16,7 @@ Documentation: https://dyl-m.github.io/liquipydia/
 liquipydia is a Python client for the Liquipedia API (LPDB v3), covering
 all 16 data types. It is the spiritual successor to the abandoned
 liquipediapy, targeting the modern REST API instead of the old MediaWiki
-one. Features include a typed httpx-based client with rate limiting and
+one. Features include a typed httpx2-based client with rate limiting and
 pagination, Pydantic v2 response models, a resource-per-endpoint
 architecture, and keyword filters that auto-convert to LPDB conditions.
 
